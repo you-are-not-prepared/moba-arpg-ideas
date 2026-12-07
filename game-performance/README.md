@@ -5,3 +5,4 @@ How the game feels and runs, not what's in it: netcode and latency, frame rate, 
 | Idea | Summary |
 |---|---|
 | [spell-prediction](spell-prediction/) | Spells react the moment you press the key, instead of a full round trip to the game server later. Each spell is split into shape, outcome and visuals |
+| [bot-simulations](bot-simulations/) | Thousands of headless bot-only matches and duels, driven by a config file, to find broken heroes, spells, mods and builds and to A/B test balance changes before anyone plays them |
