@@ -13,6 +13,7 @@ They follow the Discord channels:
 | [maps-and-layouts](maps-and-layouts/) | Map layouts, lanes, zones, objectives |
 | [items-and-economy](items-and-economy/) | Items, prices, gold and XP |
 | [game-mechanics](game-mechanics/) | Systems that span several areas (damage types, affinities, combat rules) |
+| [game-performance](game-performance/) | How the game feels and runs: netcode and latency, frame rate, server load (planned after the MVP content) |
 
 ## Adding an idea
 
