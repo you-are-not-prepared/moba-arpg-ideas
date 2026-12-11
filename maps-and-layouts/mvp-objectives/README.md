@@ -1,6 +1,13 @@
 # MVP map objectives (5)
 
-**Status:** being discussed, for [moba-arpg-game#51](https://github.com/you-are-not-prepared/moba-arpg-game/issues/51) "5 map objective types" in the Version 1.0 - MVP milestone. Names, numbers and placements are first versions to rewrite and tune. The [assumptions](#assumed-for-now) below are there so building can start; change any of them.
+**Status:** agreed 2026-12-11 (see [Decided](#decided-2026-12-11)), to be built in moba-arpg-game for [moba-arpg-game#51](https://github.com/you-are-not-prepared/moba-arpg-game/issues/51) "5 map objective types" in the Version 1.0 - MVP milestone. Numbers and placements are first versions to tune. The [assumptions](#assumed-for-now) below are there so building can start; change any of them.
+
+## Decided (2026-12-11)
+
+- **These five objectives.**
+- **Shrines on Zones give the zone's own buff** instead of gold and XP: four shrines, one in each zone. This gives the Zones layout its zone modifiers. Shrines on the other maps give gold and XP.
+- **The Reliquary offers each hero a pick of 1 of 3 mods**, free, instead of a token for the next mod.
+- **Matches last about 25 minutes**; the timers below are set for that.
 
 ## Summary
 
@@ -9,9 +16,9 @@ Five kinds of objective that give teams something to fight over besides lanes an
 | # | Objective | Kind | The question it asks | Reward |
 |---|---|---|---|---|
 | 1 | **Essence Shards** | Pickups | Who rotates to the spot first? | A 30s personal buff |
-| 2 | **Shrines** | Capture zones | Can you stand your ground? | Gold and XP for as long as you hold it |
+| 2 | **Shrines** | Capture zones | Can you stand your ground? | Gold and XP for as long as you hold it (on Zones: the zone's buff) |
 | 3 | **Juggernaut** | Neutral, then an ally | Do you take it now or keep farming? | It fights for you, pushing a lane |
-| 4 | **Reliquary** | Guarded vault | Can you clear it before they collapse on you? | Gold and a free mod for each hero |
+| 4 | **Reliquary** | Guarded vault | Can you clear it before they collapse on you? | Gold and a free mod of their choice for each hero |
 | 5 | **Guardian** | Neutral boss | Is the enemy team weak enough to risk it? | A strong 2-minute team buff |
 
 They come in that order during a match: shards from the first minute, shrines soon after, the Juggernaut and Reliquary in the mid game, and the Guardian as the late-game prize. **Not every map has all five:** each layout gets three or four that suit its shape, so the maps play differently.
@@ -60,6 +67,17 @@ A stone circle (4m radius). Stand in it with no enemy hero inside to capture it.
 
 A slow, steady income that pulls fights to fixed places. Shrines never respawn or reset; they change hands.
 
+**On Zones,** the four shrines stand in the four zones, and each gives every hero on the team that holds it the zone's buff instead of gold and XP. A team holding several gets all of their buffs.
+
+| Zone | Where | Buff while held |
+|---|---|---|
+| **Ember** (Fire) | (-28, -32), Blue's side | +8% damage |
+| **Grove** (Nature) | (-28, 32), Blue's side | +4 health per second |
+| **Frost** | (28, -32), Red's side | +8% damage reduction |
+| **Storm** (Lightning) | (28, 32), Red's side | +8% movement speed |
+
+Each team starts next to two shrines and has to take the other two from the enemy's side. (Two of the zones are called Fork and Volley in the game today; they become Grove and Storm.)
+
 ### 3. Juggernaut (neutral, then an ally)
 
 A huge stone brute in a pit. Killing it wakes it up on your side.
@@ -82,10 +100,10 @@ A sealed vault watched by three **Vault Keepers**.
 | **First spawn** | 5:00, then 6:00 after it's opened |
 | **Keepers** | 3 × 900 health, 45 damage (two melee, one ranged). They fight together: hit one and all three come. |
 | **Opening** | When the keepers are dead, a hero channels 3s at the vault (damage interrupts it) |
-| **Reward** | Every hero on the team: 150 gold and a **Relic token**: the next mod they buy is free |
+| **Reward** | Every hero on the team: 150 gold and a **pick of 1 of 3 mods**, free |
 | **Shown** | Minimap icon; the vault glows while it can be opened |
 
-The token can't be sold or traded, and it stays until used.
+**The pick:** each hero gets their own three, drawn at random from the mods that fit at least one of the spells they have equipped (all mods if none fit), no duplicates. A small panel in the HUD shows them; the hero picks one whenever they like, and it goes into the inventory (the pick waits while the inventory is full). Bots pick the first. This is the only random thing in the objectives.
 
 ### 5. Guardian (neutral boss)
 
@@ -110,7 +128,7 @@ Positions are first guesses on today's layouts and get fixed in the scenes. Ever
 | Map | Shards | Shrines | Juggernaut | Reliquary | Guardian |
 |---|---|---|---|---|---|
 | **Classic** | (-10, 10), (10, -10), by the mid lane | (-40, 40), (40, -40), in the jungle near the side lanes' corners | (24, -24), bottom jungle | — | (-24, 24), top jungle |
-| **Zones** | (-28, 32), (28, -32), in two of the zones | (0, 42), (0, -42), off the two lanes | — | — | (0, 0), the open centre |
+| **Zones** | (0, 42), (0, -42), off the two lanes | One in each zone: (-28, ±32), (28, ±32), with the zone's buff | — | — | (0, 0), the open centre |
 | **Delve** | (-24, -14), (24, -14), alcoves off the shaft | (0, -52), the deep core | (0, -64), a pit below the deep core | (0, 8), a chamber between the arms | — |
 
 Every objective is on at least two maps except the Reliquary, which suits Delve's chambers best.
@@ -120,8 +138,8 @@ Every objective is on at least two maps except the Reliquary, which suits Delve'
 1. **A third side, Neutral.** Neutrals fight whoever hits them. They don't attack first, towers and creeps ignore them, and they don't count toward the win.
 2. **Leash and reset:** a neutral pulled more than 12m from home, or left without a target for 4s, walks back and heals to full.
 3. **Team rewards go to the team that lands the last hit** (or captures, or opens). Every hero on that team gets the full amount, dead or alive, wherever they are.
-4. **No randomness:** shard kinds rotate in a fixed order, and the Juggernaut walks the nearest lane.
-5. **Timers assume matches of about 25 minutes.** A `TestObjectiveTimers` switch (like `TestPrices`) spawns everything within the first minute for testing.
+4. **No randomness** except the Reliquary's mod pick: shard kinds rotate in a fixed order, and the Juggernaut walks the nearest lane.
+5. **Timers are set for matches of about 25 minutes** (decided). A `TestObjectiveTimers` switch (like `TestPrices`) spawns everything within the first minute for testing.
 6. **Bots take part with simple rules:** they pick up shards and capture shrines near their lane, and take the Juggernaut, Reliquary and Guardian only when two or more of them are there and no enemy hero is close.
 7. **Neutrals have no damage type affinity:** they take every type normally, and they deal Physical.
 8. **Match history** records objective takes (who, what, when) the same way it records kills, so the end screen and the backoffice can show them.
@@ -135,17 +153,14 @@ What the game needs before the objectives themselves:
 3. **Objective spawner:** timers per map, announcements in the HUD ("Blue took the Guardian"), minimap icons with a countdown.
 4. **Capture zone:** progress, contesting and ownership, decided on the server and synced to clients.
 5. **Pickups:** a spawn spot that gives a buff on touch.
-6. **Network:** neutrals use `NetworkUnit`; shrine progress, pickups and announcements go through `NetworkMatch`.
-7. **Bots:** `BotBrain` goals for objectives.
+6. **The mod pick:** a HUD panel with three choices, decided on the server.
+7. **Network:** neutrals use `NetworkUnit`; shrine progress, pickups and announcements go through `NetworkMatch`.
+8. **Bots:** `BotBrain` goals for objectives.
 
 ## Open questions
 
-- **Are these the right five?** Other kinds considered: a payload to escort, a moving capture zone, a map-wide event (an eclipse that hides the minimap), vision towers to capture.
-- **Shrine reward on Zones:** plain gold and XP everywhere, or a buff themed on the zone it stands in (Ember, Frost...), which would give the Zones layout its long-promised zone modifiers?
-- **Relic token:** a free mod (as above), a choice of three mods, or something that only the Reliquary gives (a unique item)?
 - **Juggernaut's lane:** the nearest one, or the one the killing team picks?
 - **Should the Guardian get a damage type** (and with it a weakness), changing every time it respawns?
-- **How long is a match meant to be?** All timers follow from that.
 - **Should every map have all five** instead of three or four each?
 
 ## Suggested order
