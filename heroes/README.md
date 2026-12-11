@@ -14,6 +14,18 @@ The hero proposal template from Discord is a good starting point for a hero's RE
 | [Oren, Ember Duelist](oren-ember-duelist/) | Melee bruiser | Fire | Attacks build Heat; at 5 stacks, a burning burst | Blazing Leap: leap in, then burning attacks |
 | [Thessa, Windrunner](thessa-windrunner/) | Ranged skirmisher | Air | Casting gives move speed | Eye of the Storm: no mana costs, shorter cooldowns |
 
+## The original five (in the game from the start)
+
+Made before the hero proposals; written up on 2026-12-11 from the game as it is.
+
+| Hero | Role | Damage type | Passive | Signature (Q) | Ultimates (level 6) |
+|---|---|---|---|---|---|
+| [Kael, Ranger](kael-ranger/) | Ranged marksman | Physical | Projectile spells fire +1 projectile | Piercing Shot | Skybreaker Arrow · Hawk Eye · Arrow Storm |
+| [Vesh, Chronomancer](vesh-chronomancer/) | Ranged caster | Lightning | 20% shorter cooldowns | Chrono Bolt | Rewind · Time Stop · Thunderstrike |
+| [Brann, Artificer](brann-artificer/) | Ranged caster: items | Fire | Items give 10% more stats | Blast Charge | Overcharged Sockets · Bombardment · Meteor |
+| [Torvald, Bulwark](torvald-bulwark/) | Melee tank | Physical | +50 max health per level, 15% slower | Shield Bash | Aegis Wall · Unbreakable · Whirlwind |
+| [Nyx, Stalker](nyx-stalker/) | Melee assassin | Physical | +15% damage to isolated targets | Pounce | Bloodrush · Shadow Execute · Whirlwind |
+
 Each new hero covers one damage type from the [spell affinity](../game-mechanics/spell-affinity/) hexagon; the current five (Kael, Vesh, Brann, Torvald, Nyx) are mostly Physical.
 
 **Mechanics they'd add**, which also serve as building blocks for new spells and mods: slows (Ilsa, Maela), healing allies and areas on the ground (Maela, Ilsa), chain hits and an effect that follows the hero (Corvin), a leap/dash (Oren), and temporary cooldown/mana changes (Thessa).
