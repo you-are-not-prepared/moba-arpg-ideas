@@ -1,6 +1,16 @@
 # MVP shop spells (20)
 
-**Status:** proposal, first draft (2026-12-11), for [moba-arpg-game#48](https://github.com/you-are-not-prepared/moba-arpg-game/issues/48) "20 complete spells" in the Version 1.0 - MVP milestone. Names, numbers and effects are first versions to rewrite and tune.
+**Status:** all 20 built and in moba-arpg-game's `dev` (2026-12-11, [moba-arpg-game#65](https://github.com/you-are-not-prepared/moba-arpg-game/pull/65)), waiting for a playtest, for [moba-arpg-game#48](https://github.com/you-are-not-prepared/moba-arpg-game/issues/48) "20 complete spells" in the Version 1.0 - MVP milestone. Names, numbers and effects are first versions to rewrite and tune.
+
+**Decided (2026-12-11), answering the open questions below:**
+1. All 20 are adaptive.
+2. The placeholders (Projectile, Burst, Cleave, Lunge) are removed.
+3. The damage type changes the effect too, for now (subject to change).
+4. Taunted heroes can only attack.
+5. Stealth: a faint shimmer when an enemy is close.
+6. Heals and shields stay flat (no % scaling); a flat increase may come later through items.
+7. Prices don't matter yet: everything costs 1 gold for testing.
+8. All 20 are built before playtesting.
 
 ## Summary
 
