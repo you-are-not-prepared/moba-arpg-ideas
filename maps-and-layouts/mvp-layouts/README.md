@@ -4,7 +4,7 @@
 
 ## Decided (2026-12-11)
 
-- **Art: option C.** GameBuilder keeps building every map from data (terrain, walls, lanes, the NavMesh); trees, rocks, torches and other props come from free CC0 low-poly packs.
+- **Art: option A** (changed from C on 2026-12-12). GameBuilder builds everything from data, the props too: low-poly trees, rocks, crystals, pillars, stalagmites and braziers made in code. No outside models for now; packs can come later.
 - **Brush is in**, on Classic and Zones.
 - **Jungle camps are in**: small neutral camps that give gold and XP.
 - **Walls and cliffs block sight** on every map.
@@ -58,7 +58,7 @@ Small groups of neutral monsters in the jungle rooms (the dashed circles on the 
 - Team colour on the plaza and banners, so you always know whose base it is.
 
 ### 5. Art
-A stylised low-poly look, the same across the three maps, each map with its own palette and props. GameBuilder places everything; the props come from CC0 packs (see [the art options](#art-options)).
+A stylised low-poly look, the same across the three maps, each map with its own palette and props. GameBuilder places everything and makes the props in code (see [the art options](#art-options)).
 
 ### 6. Lighting
 Each map gets its own light: the sun's direction and colour, a sky and ambient colour, fog, and a post-processing profile (colour grading, a little bloom for glowing things). Shadows stay on. Delve adds local lights (torches, crystals).
@@ -122,7 +122,7 @@ Drawn from the map's own layout: walls, river, paths and zones, not only the lan
 | **B** | **Free low-poly packs** (licence CC0, free to use in a commercial game, e.g. Kenney, Quaternius, KayKit; to check each pack) placed by hand in the scenes | The best look for the least work | Hand-placed scenes stop being rebuildable from data; mixing packs looks patchy |
 | **C** | **Both: GameBuilder places everything, packs supply the props** | Terrain, walls and lanes stay generated from data; trees, rocks and torches come from a pack (imported once into `Assets/_Project/Art`, with their licence) | One pack (or one style) per kind of prop, picked with care |
 
-**Recommendation: C** (decided). The layout stays data (so walls, the NavMesh and the minimap always agree, and a change is a rebuild away), while the props look finished.
+**Decided: A** (2026-12-12; C was picked first, then dropped: models don't matter for now). Everything stays data and rebuilds in one click, with no licences to track. C stays open for later.
 
 ## Assumed for now
 
@@ -132,14 +132,14 @@ Drawn from the map's own layout: walls, river, paths and zones, not only the lan
 - **Brush:** a unit in brush is seen by enemies only from inside the same patch or within 3m of it. Attacking or casting from brush shows the attacker for 1.5s. Towers don't see into brush.
 - **Camps:** two monsters per camp (300 health and 15 damage each, built 2026-12-11; 500 and 25 was too much for a hero before level 3) that fight together: hitting one provokes both. One camp in each jungle room on Classic (8); on Zones one in the outer jungle beside each zone (4). First at 1:00, back 1:30 after cleared. The hero who lands the last hit gets 35 gold and 60 XP per monster, like a creep kill. Monsters leash back to their camp like the objectives' neutrals do.
 - **Bots** take camps near them when there's no enemy hero around, and treat brush like fog: they don't see into it.
-- **Props** come from one pack per kind of prop, picked when building starts; each pack's licence goes in `Assets/_Project/Art` with it.
+- **Props** are made in code and stand on wall tops (or are small enough to walk over: grass tufts, pebbles), so they never change the NavMesh or sight. Classic: trees and rocks. Zones: each zone's own (Grove trees, Ember glowing crystals and dark rock, Frost snowy pines and ice, Storm stone pillars and violet crystals). Delve: stalagmites, braziers at the torches, glowing crystals by the deep core and the Reliquary.
 - The game server runs the same scenes, so the NavMesh, sight, brush and camps all work there the same way.
 
 ## Open questions
 
 1. **Any changes** to the shapes on the plans: lanes, rooms, the river, the middle path, Delve's back tunnels.
 2. **Camp numbers** and how many camps: the [assumptions](#assumed-for-now) are a first guess.
-3. **Which packs** for the props: to pick together once the first map's terrain is in.
+3. **Models from packs** (option C) later, if the code-made props aren't enough.
 
 ## Suggested order
 
