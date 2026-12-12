@@ -4,6 +4,10 @@ Hero concepts: passive, ultimate, ascension paths, playstyle and visual identity
 
 The hero proposal template from Discord is a good starting point for a hero's README.
 
+## MVP heroes (game#47)
+
+[**mvp-heroes**](mvp-heroes/): the plan to finish all ten heroes for Version 1.0: a role and one new mechanic each, Thessa and Ilsa to melee, final numbers (agreed 2026-12-12).
+
 ## Proposals (all five implemented in moba-arpg-game, 2026-10-24)
 
 | Hero | Role | Damage type | Passive | Ultimate |
