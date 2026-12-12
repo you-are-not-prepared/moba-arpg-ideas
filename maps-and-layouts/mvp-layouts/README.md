@@ -130,7 +130,7 @@ Drawn from the map's own layout: walls, river, paths and zones, not only the lan
 - **Towers** stay two per lane per team, at the same spots.
 - **Objective spots** stay where they are.
 - **Brush:** a unit in brush is seen by enemies only from inside the same patch or within 3m of it. Attacking or casting from brush shows the attacker for 1.5s. Towers don't see into brush.
-- **Camps:** two monsters per camp (500 health and 25 damage each), one camp in each jungle room on Classic (8) and Zones (4). First at 1:00, back 1:30 after cleared. The hero who lands the last hit gets 35 gold and 60 XP per monster, like a creep kill. Monsters leash back to their camp like the objectives' neutrals do.
+- **Camps:** two monsters per camp (300 health and 15 damage each, built 2026-12-11; 500 and 25 was too much for a hero before level 3) that fight together: hitting one provokes both. One camp in each jungle room on Classic (8); on Zones one in the outer jungle beside each zone (4). First at 1:00, back 1:30 after cleared. The hero who lands the last hit gets 35 gold and 60 XP per monster, like a creep kill. Monsters leash back to their camp like the objectives' neutrals do.
 - **Bots** take camps near them when there's no enemy hero around, and treat brush like fog: they don't see into it.
 - **Props** come from one pack per kind of prop, picked when building starts; each pack's licence goes in `Assets/_Project/Art` with it.
 - The game server runs the same scenes, so the NavMesh, sight, brush and camps all work there the same way.

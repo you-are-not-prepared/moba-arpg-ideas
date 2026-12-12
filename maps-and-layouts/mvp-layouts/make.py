@@ -108,7 +108,7 @@ def zones():
         [(-14, 46), (-8, 54)],
     ]
     brush_q = [(-31, 15, 3.5), (-14, 22, 3), (-38, 46, 3.5), (-10, 62, 3)]
-    camps_q = [(-46, 14)]
+    camps_q = [(-43, 41)]   # the outer jungle, beside the zone (by the lane it would sit on the lane)
     walls, brush, camps = [], [], []
     for w in walls_q:
         walls += four_ways(w, mirror_z, mirror_x)
