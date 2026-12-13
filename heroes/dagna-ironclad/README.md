@@ -45,13 +45,13 @@ Leaps to a spot up to **8m** away, Unstoppable in the air, and slams down: every
 | 3 | 300 | 60s | 100 |
 
 ### B: Unstoppable Force
-For 5s she is **Unstoppable**, moves **20% faster**, and her attacks **push** enemies 1.5m away from her. The engage that lasts: she walks through the whole enemy team's crowd control.
+For 4-6s she is **Unstoppable**, moves **20% faster**, and her attacks **push** enemies 1.5m away from her. The engage that lasts: she walks through the whole enemy team's crowd control.
 
 | Rank | Duration | Cooldown | Mana |
 |---|---|---|---|
-| 1 | 5s | 80s | 80 |
+| 1 | 4s | 80s | 80 |
 | 2 | 5s | 70s | 80 |
-| 3 | 5s | 60s | 80 |
+| 3 | 6s | 60s | 80 |
 
 ### C: Whirlwind
 *Shared by Physical, melee heroes.* Spins for 3s, hitting everything around her (3m) **twice a second** while moving 15% faster.
