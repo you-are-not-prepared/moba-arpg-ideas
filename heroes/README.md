@@ -8,6 +8,23 @@ The hero proposal template from Discord is a good starting point for a hero's RE
 
 [**mvp-heroes**](mvp-heroes/): the plan to finish all ten heroes for Version 1.0: a role and one new mechanic each, Thessa and Ilsa to melee, final numbers (agreed 2026-12-12).
 
+## Ten new heroes (proposal, 2026-12-13)
+
+[**ten-new-heroes**](ten-new-heroes/): heroes 11-20, one new mechanic each, even damage types across twenty heroes, two new shared ultimates (Thunderclap, Bramble Ring). Not scheduled.
+
+| Hero | Role | Damage type | New mechanic | Signature (Q) | Ultimates (level 6) |
+|---|---|---|---|---|---|
+| [Dagna, Ironclad](dagna-ironclad/) | Melee tank: engage | Physical | Unstoppable | Rampage | Siege Breaker · Unstoppable Force · Whirlwind |
+| [Halvard, Stormhammer](halvard-stormhammer/) | Melee diver | Lightning | Tethers | Storm Hammer | Overcharge · Storm Anchor · Thunderclap |
+| [Fen, Wildheart](fen-wildheart/) | Melee bruiser: shapeshifter | Nature | Two forms | Shift | Primal Fury · Thornhide · Bramble Ring |
+| [Eira, Frostblade](eira-frostblade/) | Melee duelist | Frost | Return to a saved position | Frostcut | Shatterpoint · Winter's Edge · Frost Nova |
+| [Wren, Wind Sage](wren-wind-sage/) | Melee support | Air | Swapping places | Changing Winds | Second Wind · Whirling Kick · Tempest |
+| [Varga, Pyromancer](varga-pyromancer/) | Ranged burst mage | Fire | Fervor (no mana) | Flare | Supernova · Wildfire · Meteor |
+| [Sable, Skyhunter](sable-skyhunter/) | Ranged sniper | Air | Hold to charge | Long Draw | Horizon Shot · Updraft · Cyclone |
+| [Mirela, Rimeshaper](mirela-rimeshaper/) | Ranged terrain mage | Frost | Walls | Ice Wall | Frozen Ring · Glacier · Blizzard |
+| [Ottar, Snarewright](ottar-snarewright/) | Ranged trapper | Nature | Hidden traps | Briar Trap | Killing Field · Deadfall · Overgrowth |
+| [Calla, Bloomcaller](calla-bloomcaller/) | Ranged support | Nature | Cleanse | Purifying Bloom | Garden of Dawn · Petal Storm · Overgrowth |
+
 ## Proposals (all five implemented in moba-arpg-game, 2026-10-24)
 
 | Hero | Role | Damage type | Passive | Ultimate |
