@@ -1,6 +1,6 @@
 # Ten new heroes (11-20)
 
-**Status:** proposal, written 2026-12-13, not scheduled (no issue yet). The first part of the next content round (10 heroes, 20 spells, 30 mods, 3 maps); after that round, all heroes, old and new, get reviewed together. Numbers are first versions.
+**Status:** proposal, written 2026-12-13, for [moba-arpg-game#104](https://github.com/you-are-not-prepared/moba-arpg-game/issues/104) "10 more heroes (11-20)", part of [moba-arpg-game#103](https://github.com/you-are-not-prepared/moba-arpg-game/issues/103) "Content round 2". Not scheduled. The first part of the next content round (10 heroes, 20 spells, 30 mods, 3 maps); after that round, all heroes, old and new, get reviewed together. Numbers are first versions.
 
 ## Summary
 

@@ -10,7 +10,7 @@ The hero proposal template from Discord is a good starting point for a hero's RE
 
 ## Ten new heroes (proposal, 2026-12-13)
 
-[**ten-new-heroes**](ten-new-heroes/): heroes 11-20, one new mechanic each, even damage types across twenty heroes, two new shared ultimates (Thunderclap, Bramble Ring). Not scheduled.
+[**ten-new-heroes**](ten-new-heroes/): heroes 11-20, one new mechanic each, even damage types across twenty heroes, two new shared ultimates (Thunderclap, Bramble Ring). For [game#104](https://github.com/you-are-not-prepared/moba-arpg-game/issues/104), not scheduled.
 
 | Hero | Role | Damage type | New mechanic | Signature (Q) | Ultimates (level 6) |
 |---|---|---|---|---|---|
