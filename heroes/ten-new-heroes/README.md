@@ -18,9 +18,9 @@ The game has ten heroes, finished for Version 1.0 in [moba-arpg-game#47](https:/
 | Hero | Role | Melee/ranged | Base type | New mechanic | Passive | Signature (Q) | Ultimates (level 6) |
 |---|---|---|---|---|---|---|---|
 | [**Dagna**, Ironclad](../dagna-ironclad/) | Tank: engage | melee | Physical | **Unstoppable** (immune to crowd control) | Iron Will | Rampage | Siege Breaker · Unstoppable Force · Whirlwind |
-| [**Halvard**, Stormhammer](../halvard-stormhammer/) | Diver | melee | Lightning | **Tethers** that stun if they hold | Live Wire | Storm Hammer | Overcharge · Storm Anchor · **Thunderclap** (new shared) |
+| [**Halvard**, Stormhammer](../halvard-stormhammer/) | Diver | melee | Lightning | **Tethers** that stun if they hold | Live Wire | Storm Hammer | High Voltage · Storm Anchor · **Stormbreak** (new shared) |
 | [**Fen**, Wildheart](../fen-wildheart/) | Bruiser: shapeshifter | melee | Nature | **Two forms** (Bear and Wolf) | Wild Shape | Shift (Maul / Lunge Bite) | Primal Fury · Thornhide · **Bramble Ring** (new shared) |
-| [**Eira**, Frostblade](../eira-frostblade/) | Duelist | melee | Frost | **Return to a saved position** | Cold Steel | Frostcut | Shatterpoint · Winter's Edge · Frost Nova |
+| [**Eira**, Frostblade](../eira-frostblade/) | Duelist | melee | Frost | **Return to a saved position** | Cold Steel | Frostcut | Shatterpoint · Deep Winter · Frost Nova |
 | [**Wren**, Wind Sage](../wren-wind-sage/) | Support: warden | melee | Air | **Swapping places** | Still Mind | Changing Winds | Second Wind · Whirling Kick · Tempest |
 | [**Varga**, Pyromancer](../varga-pyromancer/) | Mage: burst | ranged | Fire | **A resource other than mana** (Fervor) | Burnout | Flare | Supernova · Wildfire · Meteor |
 | [**Sable**, Skyhunter](../sable-skyhunter/) | Sniper | ranged | Air | **Hold to charge** a spell | Steady Aim | Long Draw | Horizon Shot · Updraft · Cyclone |
@@ -73,11 +73,11 @@ Inside the two bands from [mvp-heroes](../mvp-heroes/#base-stats-and-resistances
 
 ## New shared ultimates
 
-| Lightning, melee: **Thunderclap** | Nature, melee: **Bramble Ring** |
+| Lightning, melee: **Stormbreak** | Nature, melee: **Bramble Ring** |
 |---|---|
 | Slams the ground round the hero (3.5m): damage and a **0.75s stun**, then static stays on the ground for 3s and arcs to enemies inside twice a second. | A ring of thorns round the hero (radius 4m) for 4s. Enemies who **cross the ring** (in or out) take damage and are **rooted 1s**, once per enemy. |
 
-| Rank | Thunderclap damage / arc | Bramble Ring damage | Cooldown | Mana |
+| Rank | Stormbreak damage / arc | Bramble Ring damage | Cooldown | Mana |
 |---|---|---|---|---|
 | 1 | 120 / 15 | 80 | 70s | 80 |
 | 2 | 180 / 22 | 120 | 60s | 80 |
@@ -151,3 +151,7 @@ Each step its own PR into `dev`, as with [moba-arpg-game#47](https://github.com/
 - `Scripts/Heroes/`: a component per new passive (Iron Will, Live Wire, Wild Shape, Cold Steel, Still Mind, Burnout, Steady Aim, Cold Front, Snare Mastery, Renewal).
 - `Scripts/Net/`: syncing forms, tethers, Fervor, draws, walls, traps, afterimages.
 - `Scripts/Bots/BotBrain.cs`, `UI/` (Fervor bar, draw bar, form icon, recast prompt), the Codex, the backoffice hero list, the README's Heroes section and the [logic diagrams](https://github.com/you-are-not-prepared/moba-arpg-game/tree/dev/docs/logic).
+
+## Changes since the first draft
+
+- 2026-12-13: renamed three names that clashed with shop spell names ([twenty-more-spells](../../spells-and-mods/twenty-more-spells/)): the shared Lightning melee ultimate **Thunderclap → Stormbreak** (Thunderclap is Eruption's Lightning name), Halvard's **Overcharge → High Voltage** (Rally's Lightning name), Eira's **Winter's Edge → Deep Winter** (too close to Empower's Frost Edge).

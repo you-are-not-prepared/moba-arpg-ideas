@@ -37,7 +37,7 @@ The recast is the second new piece: a spell that can be cast a second time withi
 
 ## Ultimates (R, chosen at level 6)
 
-### A: Overcharge
+### A: High Voltage
 For 6s, Live Wire's tethers stun after **1.25s** instead of 2.5s, and his attacks **chain** to 2 more enemies within 4m for 50%.
 
 | Rank | Duration | Cooldown | Mana |
@@ -55,7 +55,7 @@ Slams his hammer into the ground at his feet (4m): damage, and **every enemy her
 | 2 | 180 | 75s | 100 |
 | 3 | 240 | 60s | 100 |
 
-### C: Thunderclap
+### C: Stormbreak
 *New, shared by Lightning, melee heroes.* Slams the ground round the hero (3.5m): damage and a **0.75s stun**, then static stays on the ground for 3s and arcs to enemies inside twice a second.
 
 | Rank | Damage / arc | Cooldown | Mana |
@@ -74,9 +74,9 @@ What each talent adds to the ultimate:
 
 | Path | Level 11 (pick one) | Level 16 (pick one) |
 |---|---|---|
-| A, Overcharge | +1.5s · or · -15% cooldown | +1 chain · or · -25% cooldown |
+| A, High Voltage | +1.5s · or · -15% cooldown | +1 chain · or · -25% cooldown |
 | B, Storm Anchor | +1m radius · or · -15% cooldown | +0.5s stun · or · -25% cooldown |
-| C, Thunderclap | +0.25s stun · or · +20% damage | +25% radius · or · +30% damage |
+| C, Stormbreak | +0.25s stun · or · +20% damage | +25% radius · or · +30% damage |
 
 ## Playstyle
 Throws the hammer at a squishy target, dashes in on the recast and stays on it until the tether stuns, then the team follows up. Storm Anchor turns a team fight round him into a group stun if the enemies can't spread out in time.
@@ -87,5 +87,5 @@ Throws the hammer at a squishy target, dashes in on the recast and stays on it u
 - A `Tether` status in `Scripts/Statuses/` (source, target, range, time, what happens when it holds); the line reuses the tether look from Bulwark and Cauterize. Network sync for both ends.
 - `LiveWirePassive` in `Scripts/Heroes/` on top of `SpellHitPassive`.
 - **Recast** in `AbilityCaster`: after a cast, a window in which the same slot casts the second part, with its own (no) mana cost; the cooldown starts when the window ends. A recast prompt on the slot in the HUD.
-- Storm Hammer: a `ProjectileSpell` whose recast is a dash to the hit target (`BlinkStrikeSpell`). Storm Anchor: a burst that tethers to a point. Thunderclap: a `BurstSpell` with a stun plus a short `GroundZone` that arcs.
+- Storm Hammer: a `ProjectileSpell` whose recast is a dash to the hit target (`BlinkStrikeSpell`). Storm Anchor: a burst that tethers to a point. Stormbreak: a `BurstSpell` with a stun plus a short `GroundZone` that arcs.
 - Bots: throw at a hero within 8m, always recast when the target is low or alone; Storm Anchor when 2+ enemy heroes are within 4m.

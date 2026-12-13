@@ -10,14 +10,14 @@ The hero proposal template from Discord is a good starting point for a hero's RE
 
 ## Ten new heroes (proposal, 2026-12-13)
 
-[**ten-new-heroes**](ten-new-heroes/): heroes 11-20, one new mechanic each, even damage types across twenty heroes, two new shared ultimates (Thunderclap, Bramble Ring). For [game#104](https://github.com/you-are-not-prepared/moba-arpg-game/issues/104), not scheduled.
+[**ten-new-heroes**](ten-new-heroes/): heroes 11-20, one new mechanic each, even damage types across twenty heroes, two new shared ultimates (Stormbreak, Bramble Ring). For [game#104](https://github.com/you-are-not-prepared/moba-arpg-game/issues/104), not scheduled.
 
 | Hero | Role | Damage type | New mechanic | Signature (Q) | Ultimates (level 6) |
 |---|---|---|---|---|---|
 | [Dagna, Ironclad](dagna-ironclad/) | Melee tank: engage | Physical | Unstoppable | Rampage | Siege Breaker · Unstoppable Force · Whirlwind |
-| [Halvard, Stormhammer](halvard-stormhammer/) | Melee diver | Lightning | Tethers | Storm Hammer | Overcharge · Storm Anchor · Thunderclap |
+| [Halvard, Stormhammer](halvard-stormhammer/) | Melee diver | Lightning | Tethers | Storm Hammer | High Voltage · Storm Anchor · Stormbreak |
 | [Fen, Wildheart](fen-wildheart/) | Melee bruiser: shapeshifter | Nature | Two forms | Shift | Primal Fury · Thornhide · Bramble Ring |
-| [Eira, Frostblade](eira-frostblade/) | Melee duelist | Frost | Return to a saved position | Frostcut | Shatterpoint · Winter's Edge · Frost Nova |
+| [Eira, Frostblade](eira-frostblade/) | Melee duelist | Frost | Return to a saved position | Frostcut | Shatterpoint · Deep Winter · Frost Nova |
 | [Wren, Wind Sage](wren-wind-sage/) | Melee support | Air | Swapping places | Changing Winds | Second Wind · Whirling Kick · Tempest |
 | [Varga, Pyromancer](varga-pyromancer/) | Ranged burst mage | Fire | Fervor (no mana) | Flare | Supernova · Wildfire · Meteor |
 | [Sable, Skyhunter](sable-skyhunter/) | Ranged sniper | Air | Hold to charge | Long Draw | Horizon Shot · Updraft · Cyclone |

@@ -44,7 +44,7 @@ Lunges up to **6m** onto an enemy hero and cuts it **3 times** over 0.6s; each c
 | 2 | 90 | 60s | 80 |
 | 3 | 120 | 50s | 80 |
 
-### B: Winter's Edge
+### B: Deep Winter
 For 6s her attacks are **30% faster**, each one **slows 20%**, and every 3rd attack cuts in a circle round her (2.5m) for the attack's damage.
 
 | Rank | Duration | Cooldown | Mana |
@@ -73,7 +73,7 @@ What each talent adds to the ultimate:
 | Path | Level 11 (pick one) | Level 16 (pick one) |
 |---|---|---|
 | A, Shatterpoint | +1 cut · or · -15% cooldown | +30% damage · or · -25% cooldown |
-| B, Winter's Edge | +1.5s · or · -15% cooldown | +2s · or · every 2nd attack cuts round her |
+| B, Deep Winter | +1.5s · or · -15% cooldown | +2s · or · every 2nd attack cuts round her |
 | C, Frost Nova | +1s slow · or · +20% damage | +25% radius · or · +30% damage |
 
 ## Playstyle
@@ -85,5 +85,5 @@ Frostcuts through the enemy to slow them, wins the trade with Cold Steel, and sn
 - The **recast** in `AbilityCaster` (shared with Halvard's Storm Hammer).
 - An `Afterimage` object: a translucent copy of her capsule, server-owned and synced to both teams, gone after 3s; the snap back is a zero-time `Leap` to it.
 - `ColdSteelPassive` in `Scripts/Heroes/`: attack bonus against slowed targets, extending `Slow`.
-- Frostcut: a dash that hits along its path (like Shadowstep, which already passes through). Shatterpoint: a lunging multi-hit `MeleeSpell`. Winter's Edge: a `BuffSpell` with on-attack slow and an every-3rd-attack cleave.
+- Frostcut: a dash that hits along its path (like Shadowstep, which already passes through). Shatterpoint: a lunging multi-hit `MeleeSpell`. Deep Winter: a `BuffSpell` with on-attack slow and an every-3rd-attack cleave.
 - Bots: Frostcut onto a hero within 5m and snap back when below half health or when two enemies are near her; Shatterpoint on a low hero.
