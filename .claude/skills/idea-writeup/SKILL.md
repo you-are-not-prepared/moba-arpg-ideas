@@ -49,7 +49,7 @@ The proposal itself, in numbered `###` parts if there are several. Tables for nu
 
 - **Research write-ups** (from a `Research:` issue): answer each question from the issue under its own heading, compare the options in a table, and end with `## Recommendation` (and a rough plan if the issue asks for one). Say what was checked and when; link sources.
 - **Hero proposals:** the Discord hero proposal template, plus a stats table (role, damage type, spell colours, base stats), passive, signature, the ultimates with a rank table, playstyle. Damage types and resistances follow `game-mechanics/spell-affinity/`, kits follow `game-mechanics/hero-kit-rework/`.
-- **Once something is built,** update the Status line and add an "As built" section saying what differs from the proposal, rather than rewriting the proposal.
+- **Once something is built,** update the Status line and add an "As built" section saying what differs from the proposal, rather than rewriting the proposal. A write-up made while building (the page goes in with the game PR) can carry the as-built numbers from the start; then the "As built" section only lists what testing changed afterwards.
 - Link other repos' issues as full links or `you-are-not-prepared/<repo>#N`; link the Discord discussion if there is one.
 - Plain, short sentences; no AI attribution.
 
@@ -68,14 +68,16 @@ EDGE="/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"
 ```
 
 - Plain `--headless` (old mode) exits without writing anything; `--headless=new` and Windows-style paths (`cygpath -w`) for `--screenshot` work (tested 2026-12-10).
+- **One picture at a time.** Several Edge runs right after each other share the profile folder, and the later ones can exit without writing anything while the first still holds it (2026-12-17: of two pictures only the first was written). Run them one by one, and check every `.png` is new (`ls -la`) before reading it.
 - Look at every PNG (Read it) before committing: cut-off text and overlaps are common on the first try.
 - Commit `make.py` and the `.png` files. **Never the `.html` files or `.edge-profile/`**; `.gitignore` covers both, so don't force-add them.
 - Use the project's damage-type colours where types appear (Fire `#e0443a`, Frost `#3b9bf0`, Nature `#8fd13a`, Lightning `#a35ee0`, Physical `#a0703f`, Air `#bfc5cf`, as in spell-affinity's `make.py`).
 - Embed in the README with a relative link: `![What it shows](name.png)`.
+- **Map pictures:** start from the game's own minimap picture (`moba-arpg-game/Assets/_Project/Scenes/Map_<Id>_Minimap.png`, Red at the top), copied next to `make.py` as `map-<id>.png`, embedded as base64 and drawn over in SVG. A point in the game's metres is at `((x + 70) / 140 * size, (70 - z) / 140 * size)`. `maps-and-layouts/ironpass-and-clockwork/make.py` is the example: objectives, rings, gates and routes, a key, and two panels for a map with two states. Commit the copied `map-<id>.png` too, so the picture can be redrawn, and copy it again after the map changes.
 
 ## 4. Commit and push
 
-Commits go **straight to `main`** here (no dev, no PRs) for tomicnikola; anyone else opens a PR into `main`.
+Commits go **straight to `main`** here (no dev, no PRs) for tomicnikola; anyone else opens a PR into `main`. The push prints `remote: - Changes must be made through a pull request.`: for tomicnikola that's the ruleset noting the bypass, and the push went through. Check with `git status -sb` (no `ahead`).
 
 - Message: `#<issue> <what was written>` when there's an issue, e.g. `#6 Research: Rust rewrite options and a recommendation`. Add `Closes #<issue>` in the body when the write-up finishes the issue: pushing to `main` closes it and the board moves it to **Done** (ideas skip Ready for QA). Without an issue, a plain subject like `Game performance: bot simulations idea` is fine.
 - Push only when the user says so (the moba-ship skill's rules apply).
